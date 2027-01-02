@@ -4,6 +4,7 @@ body{
     display: block;
     width: 100%;
 }
+/* home hero section */
 .home-hero-section{
 
     background-color:#933B5B;
@@ -99,4 +100,44 @@ h1 {
 
     background-clip: text;
     -webkit-background-clip: text;
+}
+
+/* skills section */
+.skills-text-container{
+    display:flex;
+    rotate: -5deg; 
+
+    
+    flex-direction:column;
+    text-align:right;
+    justify-content:flex-end;
+}
+.skills-title{
+    color:#C52685;
+    text-transform:uppercase;
+    font-size:4rem;
+    margin-right:20px;
+    text-align:center;
+
+}
+.skills-tagline{
+    filter: url(#spray-noise);
+    font-size:2rem;
+    color:rgb(13, 13, 13);
+    width:500px;
+    margin-right:40px;
+    font-weight:500;
+}
+.skills-section{
+    background-color:#85CED1;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 800 800' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    height:60vw;
+    justify-content:center;
+    align-items:center;
+    display:flex;
+    padding:30px;
+}
+.skills-receipt{
+    transform:translateX(50deg);
+    
 }
