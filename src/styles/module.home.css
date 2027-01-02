@@ -1,0 +1,102 @@
+body{
+
+    margin: 0;
+    display: block;
+    width: 100%;
+}
+.home-hero-section{
+
+    background-color:#933B5B;
+    height:40vw;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:flex-end;
+    position: relative;
+    background-color: #933B5B;
+    display: flex;
+    flex-direction: column;
+    
+    box-sizing: border-box;
+    padding-bottom: 50px;
+}
+.home-hero-section::before {
+    content: "";
+    position: absolute;
+
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.25;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+
+h1, h2, h3, h4, h5, h6, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+.starImg{
+    width:1000;
+    margin-top:10%;
+    position:absolute;
+    display:flex;
+    z-index:100;
+
+    height:1200;
+    margin-right:0;
+    pointer-events:none;
+    justify-content:flex-end;
+    margin:auto;
+    top: -20%;
+    right: 0;
+}
+
+.noise-filter {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+h1 {
+    font-size: 6rem;
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 500;
+    line-height: 0.8em;
+    letter-spacing:-7px;
+    margin-left:50px;
+    color: #FACFFF;
+    filter: url(#spray-noise);
+
+    word-spacing:-5px;
+    margin-bottom:15px;
+}
+
+.tagline-1{
+    font-family:'Road Rage',cursive;
+    font-size:2rem;
+    margin-left:60px;
+    color: #facfffb7;
+    opacity: 0.75;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+.tagline-2{
+    font-family: 'Oswald', monospace;
+    font-size:1.4rem;
+    color: #facfffe7;
+
+    margin-left:60px;
+    opacity: 0.75;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+
+    background-clip: text;
+    -webkit-background-clip: text;
+}
